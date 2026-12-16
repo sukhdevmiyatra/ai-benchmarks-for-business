@@ -2,7 +2,7 @@
 
 Benchmarks that test AI models and agents on real business work, with links to each leaderboard, paper and code.
 
-_Last updated: December 2026 · Maintained by the [Business Bench](https://businessbench.org) team at ERP.AI_
+Maintained by the [Business Bench](https://businessbench.org) team at ERP.AI_
 
 ## Which benchmark should you check?
 
